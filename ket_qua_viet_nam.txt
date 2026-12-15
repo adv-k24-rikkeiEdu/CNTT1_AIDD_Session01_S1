@@ -1,0 +1,13 @@
+Múi giờ máy: Asia/Saigon
+Chủ nhật 06/12/2026 23:59:59 | mong đợi: T1 | thực tế: T1
+Thứ Hai 07/12/2026 00:00 | mong đợi: T2, T4, T6 | thực tế: T2, T4, T6
+Thứ Hai 07/12/2026 06:30 | mong đợi: T2, T4, T6 | thực tế: T2, T4, T6
+Thứ Hai 07/12/2026 09:00 | mong đợi: T2, T4, T6 | thực tế: T2, T4, T6
+Thứ Ba 08/12/2026 06:30 | mong đợi: T2, T4, T6 | thực tế: T2, T4, T6
+Chủ nhật 13/12/2026 23:59:59 | mong đợi: T2, T4, T6 | thực tế: T2, T4, T6
+Thứ Hai 14/12/2026 00:00 | mong đợi: (rỗng) | thực tế: (rỗng)
+Chủ nhật 27/12/2026 23:59:59 | mong đợi: (rỗng) | thực tế: (rỗng)
+Thứ Hai 28/12/2026 00:00 | mong đợi: T7 | thực tế: T7
+Thứ Sáu 01/01/2027 06:30 | mong đợi: T7 | thực tế: T7
+Chủ nhật 03/01/2027 23:59:59 | mong đợi: T7 | thực tế: T7
+Thứ Hai 04/01/2027 00:00 | mong đợi: (rỗng) | thực tế: (rỗng)
